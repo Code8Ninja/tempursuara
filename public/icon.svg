@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#1c1917"/>
+  <rect x="56" y="56" width="400" height="400" rx="72" fill="#f7f3ea"/>
+  <g transform="translate(106,130)">
+    <path d="M30 10 C 90 0, 150 0, 150 0 L150 230 C 150 230, 90 230, 30 250 Z" fill="#9a3b26"/>
+    <path d="M270 10 C 210 0, 150 0, 150 0 L150 230 C 150 230, 210 230, 270 250 Z" fill="#2d4a3e"/>
+    <rect x="138" y="0" width="24" height="250" rx="8" fill="#1c1917"/>
+    <g fill="#f7f3ea">
+      <rect x="52" y="60" width="70" height="10" rx="5"/>
+      <rect x="52" y="88" width="70" height="10" rx="5"/>
+      <rect x="52" y="116" width="48" height="10" rx="5"/>
+      <rect x="178" y="60" width="70" height="10" rx="5"/>
+      <rect x="178" y="88" width="70" height="10" rx="5"/>
+      <rect x="178" y="116" width="48" height="10" rx="5"/>
+    </g>
+    <g transform="translate(90,200)" fill="none" stroke="#1c1917" stroke-width="14" stroke-linecap="round">
+      <path d="M0 26 Q 15 26 15 13 Q 15 0 30 0"/>
+      <path d="M30 26 Q 45 26 45 13 Q 45 0 60 0"/>
+      <path d="M60 26 Q 75 26 75 13 Q 75 0 90 0"/>
+      <path d="M90 26 Q 105 26 105 13 Q 105 0 120 0"/>
+    </g>
+  </g>
+</svg>

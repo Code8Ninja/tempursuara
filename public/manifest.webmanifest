@@ -1,0 +1,25 @@
+{
+  "name": "SuaraBaca — TTS Melayu Free",
+  "short_name": "SuaraBaca",
+  "description": "Text-to-speech 100% percuma. Tampal teks, upload PDF/DOCX/gambar, dengar terus dalam browser.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f3ea",
+  "theme_color": "#1c1917",
+  "lang": "ms-MY",
+  "categories": ["education", "accessibility", "utilities"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
